@@ -33,3 +33,7 @@
 用[行程時間軸](../try/trip-timeline.md)預留步行、候車及過關時間。用[出門前查營業](../try/tw-visit.md)核對分店、最後受理時間及當日通告。香港用 HKD，澳門用 MOP，沒有指定匯率就分開計。
 
 先講明所在地、日期、時區及貨幣，勿直接套用台灣的假期、門市或取貨安排。保存方法見[使用說明](../START.md)。
+
+### 幫手改到更順口
+
+覺得有啲字眼唔似平時講法？歡迎喺[港澳用語任務](https://github.com/york0610/muse-work-skills/issues/2)留低原句同建議寫法。亦可以喺[討論區](https://github.com/york0610/muse-work-skills/discussions)分享用法。用虛構例子就得，唔使貼群組截圖。

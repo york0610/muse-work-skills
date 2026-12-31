@@ -1,0 +1,27 @@
+name: 提議或投稿新技能
+description: 說明希望 Muse 幫忙的情境，有現成規則也可直接貼上。
+title: "[技能提案] "
+labels: ["技能提案"]
+body:
+  - type: markdown
+    attributes:
+      value: "不用寫程式。這裡是公開討論，請把人名、金額、帳號、訂單和公司資料換成虛構範例。"
+  - type: textarea
+    id: task
+    attributes:
+      label: 你通常怎麼交代 Muse？
+      placeholder: "小組出遊要統計誰要搭車，有人只搭去程，有人臨時改成自己去。"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 一份好答案要做到什麼？
+      placeholder: "去回程各算幾人，還沒確認的另外列，不要直接訂車。"
+    validations:
+      required: true
+  - type: textarea
+    id: rule
+    attributes:
+      label: 你的做法、例外或技能草稿（選填）
+      description: 若參考別人的作品，附上原始連結即可。只貼你有權公開分享的文字。

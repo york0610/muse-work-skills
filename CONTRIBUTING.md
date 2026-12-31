@@ -1,10 +1,31 @@
-# 一起補充百寶袋
+# 加入百寶袋協作
 
-不會寫程式也能參與。從[回報漏項或許願](https://github.com/york0610/muse-work-skills/issues/new/choose)開始，描述一個能重現問題的短情境。繁中、簡中、粵語或英文都歡迎。
+歡迎繁中、簡中、粵語或英文投稿。登入 GitHub 後，從你最熟的事情開始。不必先成為倉庫成員，也不必把 Muse 連到 GitHub。
+
+| 我想做的事 | 從哪裡開始 |
+| --- | --- |
+| 問怎麼用、分享自己的做法 | [進討論區](https://github.com/york0610/muse-work-skills/discussions) |
+| 花五分鐘幫忙試一題 | [挑一個開放中的任務](https://github.com/york0610/muse-work-skills/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22)，留言認領，回覆自己看到的結果 |
+| 想要一個新技能或已有草稿 | [填技能提案](https://github.com/york0610/muse-work-skills/issues/new?template=01-skill.yml) |
+| 測出漏項或確認某種情境可用 | [填實測回報](https://github.com/york0610/muse-work-skills/issues/new?template=02-test.yml) |
+| 改善台灣、港澳或其他華語地區的說法 | [補在地用語](https://github.com/york0610/muse-work-skills/issues/new?template=03-locale.yml) |
+
+## 第一個貢獻可以只是一則留言
+
+從[飲料改單實測](https://github.com/york0610/muse-work-skills/issues/1)、[港澳用語](https://github.com/york0610/muse-work-skills/issues/2)或[便當團購案例](https://github.com/york0610/muse-work-skills/issues/3)挑一題。先看現有回覆，若已有同一題，直接補充不同的條件即可。
 
 **好例子**　「兩人跟單，其中一人後來改成少冰。助手把兩杯都改了。希望只改發話者那一杯。若他說兩杯都改，結果就應不同。」
 
 請以虛構資料代替真名、客戶、私訊、精確地址、交易紀錄和識別碼。不要貼登入資訊。若引用他人作品，附原始來源與授權，避免把整份第三方技能直接搬入。
+
+## 第一次送出 Pull Request
+
+1. **改一句說明**可以直接在 GitHub 打開文件，點鉛筆編輯並預覽差異。依畫面提示把變更存到你的分支或副本，選擇提出修改。
+2. **改技能或新增測試**可以先 [Fork 倉庫](https://github.com/york0610/muse-work-skills/fork)，把自己的副本下載到電腦，開一個短分支。照下方流程產生試用頁並提交，推回自己的副本。
+3. 到 [Pull requests](https://github.com/york0610/muse-work-skills/pulls) 選 **New pull request**。跨倉庫時選 **compare across forks**。目標選 `york0610/muse-work-skills` 的 `main`，來源選你修改的分支。檢查差異中沒有私人資料，再描述改動和實測結果。
+4. 投稿後可以繼續修改同一個分支。GitHub Actions 檢查檔案與試用頁，維護者再看情境、反例和資料使用範圍。合併後會先出現在主分支，已發布的舊 ZIP 不會改變。
+
+只想提供文字也歡迎直接貼在提案內。討論時對事不對人，指出觸發問題的條件，尊重不同地區的用語。
 
 ## 修改或增加技能
 

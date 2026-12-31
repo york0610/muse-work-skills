@@ -1,0 +1,5 @@
+name: inbox-triage
+title: 今天先回哪封
+description: 整理一批信件或訊息，辨認誰還在等我、哪些今天到期、哪些已有人接手，以及需要回覆的草稿。 Triage inbox threads by obligation, deadline and last reply.
+category: Productivity
+include_in_prompt: true

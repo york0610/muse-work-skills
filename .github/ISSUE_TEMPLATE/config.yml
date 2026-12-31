@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 到討論區聊聊
+    url: https://github.com/york0610/muse-work-skills/discussions
+    about: 想問怎麼用、分享心得或找人一起測試，可以先來這裡。
+  - name: 領一個新手任務
+    url: https://github.com/york0610/muse-work-skills/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22
+    about: 留言告訴大家你想試哪一題。

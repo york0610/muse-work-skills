@@ -1,0 +1,41 @@
+name: 回報實測結果或漏項
+description: 成功或失敗都歡迎，請用一個虛構案例方便重現。
+title: "[實測回報] "
+labels: ["實測回報"]
+body:
+  - type: markdown
+    attributes:
+      value: "請勿上傳真實私訊、個資、驗證碼或完整畫面。可以用三句話整理結果。"
+  - type: input
+    id: skill
+    attributes:
+      label: 技能名稱或試用頁
+      placeholder: "聚餐分帳，v1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: 怎麼測的？
+      options:
+        - 直接貼進 Muse
+        - 存好後另開對話點名使用
+        - 另開對話自然觸發
+        - 排程執行
+        - 其他工具或方式
+    validations:
+      required: true
+  - type: textarea
+    id: situation
+    attributes:
+      label: 怎麼重現？
+      placeholder: "甲墊付 120 元，三人均分。乙已還了 20 元。"
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 預期和實際的差異
+      placeholder: "預期乙還要給甲 20 元，丙給甲 40 元。實際回答忘了扣掉乙已還的金額。"
+    validations:
+      required: true

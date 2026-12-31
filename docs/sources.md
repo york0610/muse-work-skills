@@ -26,7 +26,22 @@
 
 本專案自行撰寫技能正文和虛構情境。參考連結用於說明設計選擇，技能包不內含第三方程式。黑貓封面以 AI 生成及改字。
 
-## 首版測試做到哪裡
+## 第二批技能怎麼來的
+
+| 設計線索 | 百寶袋的做法 | 最容易混淆的情境 |
+| --- | --- | --- |
+| [Skill Me 的信件分流流程](https://github.com/SkillMedev/skills/blob/main/skills/email-triage/SKILL.md) | [今天先回哪封](../try/inbox-triage.md) 先看時限，再按請求辨認目前輪到誰，整理時不動信箱。 | 同一串只回答了一半，或只有自動回條。 |
+| [Anthropic 的跨來源整合](https://github.com/anthropics/knowledge-work-plugins/blob/main/enterprise-search/skills/knowledge-synthesis/SKILL.md) | [哪一版才算數](../try/version-check.md) 把時間、場次、人數分開比，保留能回查的決議。 | 晚轉貼的舊公告看起來比正式變更新。 |
+| [Anthropic 的文件協作與讀者測試](https://github.com/anthropics/skills/blob/main/skills/doc-coauthoring/SKILL.md) | [交接文件試走](../try/handoff-check.md) 依代班者的權限找出第一個卡點。 | 原作者知道共用區入口，新人連正確版本都找不到。 |
+| [Muse 玩法研究所整理的過期記憶案例](https://muse.wealcalc.com/case/memory-overwrite-weekly-review/) | [舊偏好健檢](../try/preference-check.md) 分清對象、用途及有效期間，先列差異。 | 代同事下單或單日變更被永久當成本人偏好。 |
+
+這些是重新設計的中文工作流程和虛構題目。第四項採用社群整理的個案，沒有把個別經驗當成普遍故障。
+
+## v1.1.0 測試範圍
+
+本版共有 20 組技能、40 道手動驗收題。另一個 AI 助手在未收到參考答案的情況下，分別試做四個新增技能的首題和追問。交接題顯示「缺入口」可能比「選錯檔案」更早發生，驗收條件已納入這個差異。試跑沒有存取真實信箱、記憶或共用檔，也未驗證 Muse 帳號的觸發行為。
+
+## v1.0.0 首版測試紀錄
 
 - **自動檢查**核對 16 份技能的格式、設定檔、試用頁、題庫對應、文件內部連結與 ZIP 內容。這不會執行 Muse。
 - **獨立試跑**由另一個 AI 助手在未提供參考答案的情況下，試做交付前核對、飲料便當揪團、聚餐分帳、中斷後接手的首題。依結果補上查無紀錄和取消授權的處理。

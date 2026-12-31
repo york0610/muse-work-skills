@@ -1,0 +1,5 @@
+name: preference-check
+title: 舊偏好健檢
+description: 當推薦沿用舊資料、不同對話的偏好互相矛盾，或使用者要盤點過期記憶時，辨認現行規則、短期例外與待確認項目。 Review stale preferences without silently overwriting memory.
+category: Productivity
+include_in_prompt: true

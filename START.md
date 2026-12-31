@@ -17,6 +17,7 @@
 | 交辦與驗收 | `work-check` · `verify-claims` · `connection-check` |
 | 行程、比較與推薦 | `trip-timeline` · `price-check` · `first-pass` |
 | 開會、排程、中斷與修正 | `meeting-actions` · `schedule-check` · `resume-work` · `learn-correction` |
+| 信件分流、版本比對、文件交接與舊偏好 | `inbox-triage` · `version-check` · `handoff-check` · `preference-check` |
 | 台灣日常 | `tw-group-order` · `tw-split` · `tw-date` · `tw-visit` · `tw-line` · `tw-pickup` |
 
 ## 選用保存功能

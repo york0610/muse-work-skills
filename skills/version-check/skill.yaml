@@ -1,0 +1,5 @@
+name: version-check
+title: 哪一版才算數
+description: 對照群組、郵件、文件和表格的不同版本，找出已拍板內容、尚未決定的差異及需要同步之處。 Reconcile conflicting records across channels and revisions.
+category: Productivity
+include_in_prompt: true

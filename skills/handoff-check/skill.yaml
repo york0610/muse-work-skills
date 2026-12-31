@@ -1,0 +1,5 @@
+name: handoff-check
+title: 交接文件試走
+description: 檢查交接文件、教學或 SOP 能否讓第一次接手的人獨立完成，補齊入口、卡點與驗收方法。 Test handoff instructions from a new reader’s perspective.
+category: Productivity
+include_in_prompt: true

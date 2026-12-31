@@ -2,11 +2,19 @@
 
 # 百寶袋｜Muse Skill
 
-**給台灣使用者的 16 個 Muse 技能。** 從「這件事真的辦好了嗎？」到「誰的珍奶改成無糖？」挑一個情境，把指令貼進 Muse 就能試。
+**從台灣日常出發的 20 個 Muse 技能，邀請華語社群一起改進。** 從「這件事真的辦好了嗎？」到「誰的珍奶改成無糖？」挑一個情境，把指令貼進 Muse 就能試。
 
 [繁體中文教學](START.md)　·　[简体中文指南](docs/zh-CN.md)　·　[香港及澳門用法](docs/zh-HK.md)　·　[English](docs/english.md)
 
 [先試交付前核對](try/work-check.md)　·　[下載純文字技能包](https://github.com/york0610/muse-work-skills/releases/latest/download/muse-skill-kit.zip)　·　[安裝與排錯](docs/guide.md)　·　[許願或回報](https://github.com/york0610/muse-work-skills/issues/new/choose)
+
+## 一起做百寶袋
+
+不會寫程式也可以加入。到[討論區](https://github.com/york0610/muse-work-skills/discussions)聊用法，或從[開放認領的新手任務](https://github.com/york0610/muse-work-skills/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22)挑一題，在下面留言就能參與。
+
+[提議新技能](https://github.com/york0610/muse-work-skills/issues/new?template=01-skill.yml)　·　[回報實測](https://github.com/york0610/muse-work-skills/issues/new?template=02-test.yml)　·　[補在地用語](https://github.com/york0610/muse-work-skills/issues/new?template=03-locale.yml)　·　[投稿指南](CONTRIBUTING.md)
+
+**這次新增**　[今天先回哪封](try/inbox-triage.md)、[哪一版才算數](try/version-check.md)、[交接文件試走](try/handoff-check.md)、[舊偏好健檢](try/preference-check.md)。每個都附一題測試和一題追問。
 
 ## 百寶袋怎麼用？
 
@@ -67,6 +75,10 @@
 
 | 你想解決的事 | 點進去試 | 要核對的細節 |
 | --- | --- | --- |
+| 今天有誰在等我回信 | [今天先回哪封](try/inbox-triage.md) | 把一封信拆成多個請求，分清已回、待回和等對方 |
+| 群組和信件寫得不一樣 | [哪一版才算數](try/version-check.md) | 分開看欄位、場次和決議，避免舊轉貼蓋過新公告 |
+| 明天代班的人看得懂嗎 | [交接文件試走](try/handoff-check.md) | 用新人的權限找第一個卡點與驗收方法 |
+| 為什麼總拿舊偏好推薦 | [舊偏好健檢](try/preference-check.md) | 分開本人、他人、短期例外和長期偏好，預設只讀 |
 | 散會了，誰要接著做 | [會議接球清單](try/meeting-actions.md) | 區分提案、決議、承諾和待認領事項 |
 | 每天都有排，怎麼沒收到 | [排程健檢](try/schedule-check.md) | 設定、這次執行、產出和送達分開查 |
 | 送出後斷線，能再按嗎 | [中斷後接手](try/resume-work.md) | 查本次回執，避免重送或重做已撤回的事 |
@@ -78,7 +90,7 @@
 | --- | --- |
 | [試用頁](try/) | 複製整段指令、跑兩道驗收題、選擇是否保存 |
 | [技能原始檔](skills/) | 查看各技能的 `SKILL.md` 規則與 `skill.yaml` 名稱和觸發說明 |
-| [情境題庫](tests/cases.yml) | 一次讀完 32 個例子和驗收重點 |
+| [情境題庫](tests/cases.yml) | 一次讀完 40 個例子和驗收重點 |
 | [安裝與排錯](docs/guide.md) | 學會判斷有沒有存好、為什麼排程沒跟著改、如何安全更新 |
 | [版本下載](https://github.com/york0610/muse-work-skills/releases) | 找只含技能、說明和授權的 ZIP，也可以保留舊版 |
 

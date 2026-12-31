@@ -1,0 +1,24 @@
+name: 補充在地用語或地區差異
+description: 分享一段在你的地區更自然、更準確的說法。
+title: "[在地用語] "
+labels: ["在地用語", "documentation"]
+body:
+  - type: input
+    id: context
+    attributes:
+      label: 哪個技能、哪種語言或使用情境？
+      placeholder: "聚餐分帳，香港朋友群組"
+    validations:
+      required: true
+  - type: textarea
+    id: wording
+    attributes:
+      label: 你平常會怎麼說？跟原本的意思有差嗎？
+      placeholder: "例如「分帳」在這個場合會講「夾錢」。請用虛構人物和資料。"
+    validations:
+      required: true
+  - type: textarea
+    id: reference
+    attributes:
+      label: 影響答案的當地規則或公開參考（選填）
+      description: 牽涉地區或服務規則時，歡迎附公開來源及適用日期。
