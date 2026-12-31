@@ -1,0 +1,5 @@
+name: schedule-check
+title: 排程健檢
+description: 處理「明明排了卻沒收到」「自動任務有照新規則跑嗎」等提醒、日報與週期工作檢查。 Audit scheduling, actual runs and delivery separately.
+category: Productivity
+include_in_prompt: true

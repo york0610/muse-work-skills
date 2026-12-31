@@ -1,0 +1,5 @@
+name: price-check
+title: 同條件比價
+description: 比較報價、代購、訂閱或不同容量與組合優惠，判斷實付、單價和什麼條件下會翻盤。 Compare like-for-like prices and recalculate before ranking.
+category: Productivity
+include_in_prompt: true

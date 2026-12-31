@@ -1,0 +1,5 @@
+name: resume-work
+title: 中斷後接手
+description: 處理中斷、逾時、卡在送出畫面或批次做到一半的工作，避免重送與漏件。 Recover interrupted actions without duplicate submissions.
+category: Productivity
+include_in_prompt: true

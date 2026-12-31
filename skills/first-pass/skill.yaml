@@ -1,0 +1,5 @@
+name: first-pass
+title: 第一版就能用
+description: 做有取捨的推薦清單、採買指南、申請流程或新手教學，尤其是「別只列常見的」「從頭帶我做完」。 Build decision-ready shortlists and end-to-end guides.
+category: Productivity
+include_in_prompt: true

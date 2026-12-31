@@ -1,0 +1,5 @@
+name: tw-split
+title: 聚餐分帳
+description: 處理台幣 AA、多人代墊、有人沒喝酒、先離席、已轉部分與整元尾差，給出誰還要轉給誰。 Split shared bills with exclusions and prior transfers.
+category: Productivity
+include_in_prompt: true

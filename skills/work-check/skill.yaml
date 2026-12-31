@@ -1,0 +1,5 @@
+name: work-check
+title: 交付前核對
+description: 處理有多項要求、需要查證或驗收的交辦，尤其是「幫我一次做齊」「確認真的完成」。單純改寫或閒聊不必啟動。 Verify multi-part work before claiming completion.
+category: Productivity
+include_in_prompt: true

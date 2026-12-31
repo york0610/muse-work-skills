@@ -1,0 +1,5 @@
+name: verify-claims
+title: 壞消息先查證
+description: 查證「是不是買錯了」「還沒公布嗎」「一定要付費嗎」等可能讓人改變安排的說法，或比對互相矛盾的消息。 Check consequential claims, exceptions and missing evidence.
+category: Productivity
+include_in_prompt: true

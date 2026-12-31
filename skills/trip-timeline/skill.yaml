@@ -1,0 +1,5 @@
+name: trip-timeline
+title: 行程時間軸
+description: 安排或修改一日遊、跨城轉乘、約會動線，檢查走路、候車、轉乘、刪站與最晚入場。 Plan realistic routes and recalculate after changes.
+category: Productivity
+include_in_prompt: true

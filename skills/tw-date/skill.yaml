@@ -1,0 +1,5 @@
+name: tw-date
+title: 民國日期與截止日
+description: 換算明示的民國年、核對星期、台北時間跨日、月底與上班日截止。 Normalize ROC dates, local times and deadlines.
+category: Productivity
+include_in_prompt: true

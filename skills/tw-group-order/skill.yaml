@@ -1,0 +1,5 @@
+name: tw-group-order
+title: 飲料便當揪團
+description: 整理台灣群組的飲料、便當接龍，處理 +1、改單、取消、甜度冰量、加料、個人小計與缺漏。 Reconcile drink and lunch orders from chat edits.
+category: Productivity
+include_in_prompt: true

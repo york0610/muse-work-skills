@@ -1,0 +1,5 @@
+name: connection-check
+title: 串接驗收
+description: 驗證 OAuth、應用程式安裝、API 或雲端服務能否在指定帳號與資源完成目標操作。 Distinguish sign-in from working access to the target.
+category: Productivity
+include_in_prompt: true

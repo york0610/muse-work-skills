@@ -1,0 +1,5 @@
+name: tw-visit
+title: 出門前查營業
+description: 查台灣連假營業、分店公休、臨時停業、窗口受理、最後入場或預約限制，避免白跑。 Check location-specific openings and service cutoffs.
+category: Productivity
+include_in_prompt: true

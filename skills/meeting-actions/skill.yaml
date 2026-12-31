@@ -1,0 +1,5 @@
+name: meeting-actions
+title: 會議接球清單
+description: 從會議筆記、群組討論或逐字稿提出決議、誰接手、截止日與尚待拍板的事項。 Extract decisions and traceable commitments from notes.
+category: Productivity
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: learn-correction
+title: 把修正變成習慣
+description: 使用者要求「這點下次記住」「把這個錯整理成技能」時，萃取有範圍、例外和驗收案例的工作規則。 Turn feedback into a scoped rule with a counterexample.
+category: Productivity
+include_in_prompt: true

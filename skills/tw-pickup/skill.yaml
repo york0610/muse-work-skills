@@ -1,0 +1,5 @@
+name: tw-pickup
+title: 超商取貨整理
+description: 整理超商取貨通知、店到店包裹與到店付款清單，核對門市、末日、改店和已領紀錄。 Reconcile pickup notices without disclosing codes.
+category: Productivity
+include_in_prompt: true
