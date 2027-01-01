@@ -20,6 +20,7 @@
 
 | 需求 | 点开复制 |
 | --- | --- |
+| 社交平台与预订 | [核实 Threads 反馈](../try/threads-review.md) · [检查授权范围](../try/access-review.md) · [从收藏里挑周末活动](../try/saved-outings.md) · [预订防重复](../try/booking-check.md) |
 | 工作验收 | [任务检查](../try/work-check.md) · [事实核查](../try/verify-claims.md) · [账号连接测试](../try/connection-check.md) |
 | 旅行与对话接续 | [多日行程规划](../try/trip-planner.md) · [临时改行程](../try/trip-replan.md) · [长对话防遗漏](../try/stay-on-track.md) · [换聊天接着做](../try/chat-handoff.md) |
 | 出行消费 | [交通时间核对](../try/trip-timeline.md) · [同条件比价](../try/price-check.md) · [实用推荐与教程](../try/first-pass.md) |

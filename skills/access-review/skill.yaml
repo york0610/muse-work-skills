@@ -1,0 +1,5 @@
+name: access-review
+title: 授權前先看範圍
+description: 使用者問「這真的要開全部權限嗎」「只想看貼文卻要我重新驗證」時，按工作範圍盤點必要存取與替代方案。 Review task permissions and handle unexpected verification prompts without changing settings.
+category: Productivity
+include_in_prompt: true

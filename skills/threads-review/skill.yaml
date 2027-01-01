@@ -1,0 +1,5 @@
+name: threads-review
+title: 脆上回報查核
+description: 處理「幫我去脆上看看大家卡在哪」「這幾串算幾個案例」等 Threads 公開討論彙整，去重、核對原文與搜尋範圍。 Review public Threads reports and separate first-hand accounts from reposts.
+category: Productivity
+include_in_prompt: true

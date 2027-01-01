@@ -4,7 +4,7 @@
 
 ## 先試用，不用裝整包
 
-要排旅行、修復漏掉的條件或換聊天室，先開 [QUICKSTART.md](QUICKSTART.md)。挑一段複製，三段都沒有夾帶測試題，能直接接上自己的任務。
+要排旅行、修復漏項、換聊天室、找出舊偏好或查核脆上回報，先開 [QUICKSTART.md](QUICKSTART.md)。挑一段複製，就能接上自己的任務。
 
 在 GitHub 挑一個技能，複製試用頁的第一個文字區塊，貼進 Muse。這一段包含完整規則和虛構任務，只有任務需要換成你的內容。先看回答，再展開驗收重點，接著貼第二題。不要把參考答案一起貼進去。
 
@@ -16,6 +16,8 @@
 
 | 想做什麼 | 技能資料夾代號 |
 | --- | --- |
+| 看脆上回報、確認要開哪些權限 | `threads-review` · `access-review` |
+| 整理週末收藏、檢查重複訂位和訂金 | `saved-outings` · `booking-check` |
 | 交辦與驗收 | `work-check` · `verify-claims` · `connection-check` |
 | 多日行程、途中更改 | `trip-planner` · `trip-replan` |
 | 聊久了漏掉要求、換聊天室接續 | `stay-on-track` · `chat-handoff` |

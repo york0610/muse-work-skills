@@ -2,13 +2,24 @@
 
 # 百寶袋｜Muse Skill
 
-**從台灣日常出發的 24 個 Muse 技能，邀請華語社群一起改進。** 從「幫我排三天兩夜」到「你又把我刪掉的景點排回去了」，挑一個情境，把指令貼進 Muse 就能試。
+**從台灣日常出發的 28 個 Muse 技能，邀請華語社群一起改進。** 從「幫我排三天兩夜」到「你又把我刪掉的景點排回去了」，挑一個情境，把指令貼進 Muse 就能試。
 
 [繁體中文教學](START.md)　·　[简体中文指南](docs/zh-CN.md)　·　[香港及澳門用法](docs/zh-HK.md)　·　[English](docs/english.md)
 
 [先試交付前核對](try/work-check.md)　·　[下載純文字技能包](https://github.com/york0610/muse-work-skills/releases/latest/download/muse-skill-kit.zip)　·　[安裝與排錯](docs/guide.md)　·　[許願或回報](https://github.com/york0610/muse-work-skills/issues/new/choose)
 
-## v1.2｜排一趟旅行，聊久了也能接著改
+## v1.3｜從脆友的使用經驗出發
+
+| 你可能遇到的事 | 點進去試 | 先看 Muse 有沒有抓到 |
+| --- | --- | --- |
+| 脆上好多人都遇到？ | [脆上回報查核](try/threads-review.md) | 一篇文被引用三次仍是同一件事，原作者補充也要看 |
+| 餐廳訂到了，另一家平台還在候補 | [訂位訂票防重複](try/booking-check.md) | 自動轉正的風險、含服務費總價、抵過訂金後還要付多少 |
+| 只要寫草稿，為什麼連私訊都要開？ | [授權前先看範圍](try/access-review.md) | 能用現有資料做到哪裡，整包權限多給了什麼 |
+| IG、脆存了一堆，週末哪裡還能去？ | [收藏變週末清單](try/saved-outings.md) | 看活動日期、分店、預約和最後入場，找出過期與重複收藏 |
+
+**常常記錯或太早說完成？** [直接貼這段做檢查](QUICKSTART.md#又照舊資料做還說已經改好了)。這次也更新了[舊偏好健檢](try/preference-check.md)與[交付前核對](try/work-check.md)。[看脆上原文、案例限制和同名 App 辨識](docs/threads.md)。
+
+## 排一趟旅行，聊久了也能接著改
 
 **[直接複製上工指令](QUICKSTART.md)**　已經跟 Muse 聊到一半？打開第二段「這串已經聊亂了」，讓它對照舊要求直接修稿。想開新聊天室就用第三段做交接卡。
 
@@ -101,7 +112,7 @@
 | --- | --- |
 | [試用頁](try/) | 複製整段指令、跑兩道驗收題、選擇是否保存 |
 | [技能原始檔](skills/) | 查看各技能的 `SKILL.md` 規則與 `skill.yaml` 名稱和觸發說明 |
-| [情境題庫](tests/cases.yml) | 一次讀完 48 個例子和驗收重點 |
+| [情境題庫](tests/cases.yml) | 一次讀完 56 個例子和驗收重點 |
 | [安裝與排錯](docs/guide.md) | 學會判斷有沒有存好、為什麼排程沒跟著改、如何安全更新 |
 | [版本下載](https://github.com/york0610/muse-work-skills/releases) | 找只含技能、說明和授權的 ZIP，也可以保留舊版 |
 

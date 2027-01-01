@@ -1,0 +1,5 @@
+name: booking-check
+title: 訂位訂票防重複
+description: 處理「幫我看有沒有位」「只要一張」「訂金算進去了嗎」等訂位、訂票前的數量與費用核對，或核查疑似重複的訂單。 Check booking limits, deposits and duplicate reservations.
+category: Productivity
+include_in_prompt: true

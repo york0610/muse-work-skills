@@ -8,6 +8,7 @@ A community collection for Meta Muse, written in Traditional Chinese for everyda
 
 | Task | Guides |
 | --- | --- |
+| Public posts and bookings | [Review Threads reports](../try/threads-review.md) · [Check requested permissions](../try/access-review.md) · [Plan from saved posts](../try/saved-outings.md) · [Check bookings and deposits](../try/booking-check.md) |
 | Travel and continuity | [Plan a trip](../try/trip-planner.md) · [Replan](../try/trip-replan.md) · [Recover requirements](../try/stay-on-track.md) · [Switch chats](../try/chat-handoff.md) |
 | Everyday life | [Group orders](../try/tw-group-order.md) · [Splitting bills](../try/tw-split.md) · [Taiwan dates](../try/tw-date.md) · [Opening hours](../try/tw-visit.md) · [LINE messages](../try/tw-line.md) · [Parcel pickup](../try/tw-pickup.md) |
 | Decisions | [Check before reporting](../try/work-check.md) · [Verify claims](../try/verify-claims.md) · [Connection checks](../try/connection-check.md) · [Travel timelines](../try/trip-timeline.md) · [Compare costs](../try/price-check.md) · [First drafts](../try/first-pass.md) |

@@ -34,6 +34,10 @@
 
 先講明所在地、日期、時區及貨幣，勿直接套用台灣的假期、門市或取貨安排。保存方法見[使用說明](../START.md)。
 
+### 睇完 Threads，想約人去市集再訂枱
+
+用[脆上回報查核](../try/threads-review.md)對返原帖同更正，再用[收藏變週末清單](../try/saved-outings.md)睇邊場仲入得。已經訂咗一枱，另一個平台仲候補緊？試下[訂位訂票防重複](../try/booking-check.md)，講清楚訂金可唔可以扣返。只係想整理貼文，先用[授權前先看範圍](../try/access-review.md)睇下需唔需要連結帳戶。
+
 ### 幫手改到更順口
 
 覺得有啲字眼唔似平時講法？歡迎喺[在地用語表格](https://github.com/york0610/muse-work-skills/issues/new?template=03-locale.yml)留低原句同建議寫法。亦可以喺[討論區](https://github.com/york0610/muse-work-skills/discussions)分享用法。用虛構例子就得，唔使貼群組截圖。
