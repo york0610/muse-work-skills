@@ -151,7 +151,7 @@ def check_links():
 def build_zip(files):
     dest = ROOT / 'dist/muse-skill-kit.zip'
     dest.parent.mkdir(exist_ok=True)
-    files = [ROOT / 'LICENSE', ROOT / 'START.md', *files]
+    files = [ROOT / 'LICENSE', ROOT / 'START.md', ROOT / 'QUICKSTART.md', *files]
     with ZipFile(dest, 'w') as archive:
         for path in files:
             entry = ZipInfo(path.relative_to(ROOT).as_posix())

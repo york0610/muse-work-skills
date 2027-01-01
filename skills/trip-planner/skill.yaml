@@ -1,0 +1,5 @@
+name: trip-planner
+title: 多日行程規劃
+description: 從零安排自由行、多日旅行或家族出遊，整合住宿、交通、餐食、預算和雨備。適合「幫我排幾天幾夜」「想玩得順又不要太趕」。 Plan a realistic multi-day itinerary around bookings, pace and costs.
+category: Productivity
+include_in_prompt: true

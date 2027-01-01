@@ -1,0 +1,5 @@
+name: chat-handoff
+title: 換聊天室接續
+description: 要開新聊天室、明天接著做、整理可複製交接卡，或貼上交接卡要求接續時使用。只交接指定任務，不必重貼歷史對話。 Create or resume a compact handoff between chats.
+category: Productivity
+include_in_prompt: true

@@ -36,4 +36,8 @@
 
 ### 幫手改到更順口
 
-覺得有啲字眼唔似平時講法？歡迎喺[港澳用語任務](https://github.com/york0610/muse-work-skills/issues/2)留低原句同建議寫法。亦可以喺[討論區](https://github.com/york0610/muse-work-skills/discussions)分享用法。用虛構例子就得，唔使貼群組截圖。
+覺得有啲字眼唔似平時講法？歡迎喺[在地用語表格](https://github.com/york0610/muse-work-skills/issues/new?template=03-locale.yml)留低原句同建議寫法。亦可以喺[討論區](https://github.com/york0610/muse-work-skills/discussions)分享用法。用虛構例子就得，唔使貼群組截圖。
+
+### 傾到一半，想改一日行程
+
+先用[多日行程規劃](../try/trip-planner.md)排行程，再用[途中改行程](../try/trip-replan.md)試算「如果第二日落雨，唔行山，其他照舊」。想搵返傾好咗嘅條件，用[長對話防漏](../try/stay-on-track.md)。轉新對話前用[換聊天室接續](../try/chat-handoff.md)，將交接卡貼過去，講埋下一步想做乜。

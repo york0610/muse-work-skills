@@ -8,6 +8,7 @@ A community collection for Meta Muse, written in Traditional Chinese for everyda
 
 | Task | Guides |
 | --- | --- |
+| Travel and continuity | [Plan a trip](../try/trip-planner.md) · [Replan](../try/trip-replan.md) · [Recover requirements](../try/stay-on-track.md) · [Switch chats](../try/chat-handoff.md) |
 | Everyday life | [Group orders](../try/tw-group-order.md) · [Splitting bills](../try/tw-split.md) · [Taiwan dates](../try/tw-date.md) · [Opening hours](../try/tw-visit.md) · [LINE messages](../try/tw-line.md) · [Parcel pickup](../try/tw-pickup.md) |
 | Decisions | [Check before reporting](../try/work-check.md) · [Verify claims](../try/verify-claims.md) · [Connection checks](../try/connection-check.md) · [Travel timelines](../try/trip-timeline.md) · [Compare costs](../try/price-check.md) · [First drafts](../try/first-pass.md) |
 | Teamwork | [Meeting actions](../try/meeting-actions.md) · [Schedule audit](../try/schedule-check.md) · [Resume interrupted work](../try/resume-work.md) · [Learn from corrections](../try/learn-correction.md) |
@@ -17,4 +18,4 @@ A community collection for Meta Muse, written in Traditional Chinese for everyda
 
 These instructions do not train a model or grant it access. Custom skill behavior varies by environment and has not been verified on a live Muse account for this release. [Design notes](sources.md) · [MIT license](../LICENSE)
 
-**Contribute in any language.** [Join a discussion](https://github.com/york0610/muse-work-skills/discussions), [try a starter task](https://github.com/york0610/muse-work-skills/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22), or [propose a skill](https://github.com/york0610/muse-work-skills/issues/new?template=01-skill.yml). Use fictional examples and leave out private material. To contribute files, fork the repository and open a pull request against `main`. See the [contribution guide](../CONTRIBUTING.md).
+**Contribute in any language.** [Join a discussion](https://github.com/york0610/muse-work-skills/discussions), [try a handoff exercise](continuity.md), or [propose a skill](https://github.com/york0610/muse-work-skills/issues/new?template=01-skill.yml). Use fictional examples and leave out private material. To contribute files, fork the repository and open a pull request against `main`. See the [contribution guide](../CONTRIBUTING.md).

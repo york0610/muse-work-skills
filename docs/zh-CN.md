@@ -21,7 +21,8 @@
 | 需求 | 点开复制 |
 | --- | --- |
 | 工作验收 | [任务检查](../try/work-check.md) · [事实核查](../try/verify-claims.md) · [账号连接测试](../try/connection-check.md) |
-| 出行消费 | [行程规划](../try/trip-timeline.md) · [同条件比价](../try/price-check.md) · [实用推荐与教程](../try/first-pass.md) |
+| 旅行与对话接续 | [多日行程规划](../try/trip-planner.md) · [临时改行程](../try/trip-replan.md) · [长对话防遗漏](../try/stay-on-track.md) · [换聊天接着做](../try/chat-handoff.md) |
+| 出行消费 | [交通时间核对](../try/trip-timeline.md) · [同条件比价](../try/price-check.md) · [实用推荐与教程](../try/first-pass.md) |
 | 团队协作 | [会议纪要](../try/meeting-actions.md) · [定时任务](../try/schedule-check.md) · [断线续办](../try/resume-work.md) · [复盘纠错](../try/learn-correction.md) |
 | 信息整理 | [邮件分流](../try/inbox-triage.md) · [核对不同版本](../try/version-check.md) · [交接文档检查](../try/handoff-check.md) · [检查过期偏好](../try/preference-check.md) |
 | 日常生活 | [群接龙](../try/tw-group-order.md) · [多人分账](../try/tw-split.md) · [群通知](../try/tw-line.md) · [到店前核实](../try/tw-visit.md) · [包裹自提](../try/tw-pickup.md) · [台湾日期换算](../try/tw-date.md) |
@@ -44,4 +45,4 @@
 
 ## 一起参与
 
-欢迎直接用简体中文[提出新技能](https://github.com/york0610/muse-work-skills/issues/new?template=01-skill.yml)、[补充本地说法](https://github.com/york0610/muse-work-skills/issues/new?template=03-locale.yml)或加入[讨论区](https://github.com/york0610/muse-work-skills/discussions)。第一次参与可以在[新手任务](https://github.com/york0610/muse-work-skills/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22)里留一条实测结果。也可以按[投稿指南](../CONTRIBUTING.md)提交修改。
+欢迎直接用简体中文[提出新技能](https://github.com/york0610/muse-work-skills/issues/new?template=01-skill.yml)、[补充本地说法](https://github.com/york0610/muse-work-skills/issues/new?template=03-locale.yml)或加入[讨论区](https://github.com/york0610/muse-work-skills/discussions)。可以先做一次[跨对话练习](continuity.md)，再按[投稿指南](../CONTRIBUTING.md)提交修改。

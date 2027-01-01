@@ -1,0 +1,5 @@
+name: trip-replan
+title: 途中改行程
+description: 行程已排好，遇到下雨、誤點、刪站、換住宿或只想改其中一天時，保留原本決定並重算受影響路線。 Replan a trip after a disruption without losing prior decisions.
+category: Productivity
+include_in_prompt: true

@@ -4,6 +4,8 @@
 
 ## 先試用，不用裝整包
 
+要排旅行、修復漏掉的條件或換聊天室，先開 [QUICKSTART.md](QUICKSTART.md)。挑一段複製，三段都沒有夾帶測試題，能直接接上自己的任務。
+
 在 GitHub 挑一個技能，複製試用頁的第一個文字區塊，貼進 Muse。這一段包含完整規則和虛構任務，只有任務需要換成你的內容。先看回答，再展開驗收重點，接著貼第二題。不要把參考答案一起貼進去。
 
 下載 ZIP 的人可以直接用文字編輯器打開下表中的 `skills/代號/SKILL.md`，把內容貼在這句話後面。
@@ -15,6 +17,8 @@
 | 想做什麼 | 技能資料夾代號 |
 | --- | --- |
 | 交辦與驗收 | `work-check` · `verify-claims` · `connection-check` |
+| 多日行程、途中更改 | `trip-planner` · `trip-replan` |
+| 聊久了漏掉要求、換聊天室接續 | `stay-on-track` · `chat-handoff` |
 | 行程、比較與推薦 | `trip-timeline` · `price-check` · `first-pass` |
 | 開會、排程、中斷與修正 | `meeting-actions` · `schedule-check` · `resume-work` · `learn-correction` |
 | 信件分流、版本比對、文件交接與舊偏好 | `inbox-triage` · `version-check` · `handoff-check` · `preference-check` |

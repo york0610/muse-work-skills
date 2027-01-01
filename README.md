@@ -2,19 +2,30 @@
 
 # 百寶袋｜Muse Skill
 
-**從台灣日常出發的 20 個 Muse 技能，邀請華語社群一起改進。** 從「這件事真的辦好了嗎？」到「誰的珍奶改成無糖？」挑一個情境，把指令貼進 Muse 就能試。
+**從台灣日常出發的 24 個 Muse 技能，邀請華語社群一起改進。** 從「幫我排三天兩夜」到「你又把我刪掉的景點排回去了」，挑一個情境，把指令貼進 Muse 就能試。
 
 [繁體中文教學](START.md)　·　[简体中文指南](docs/zh-CN.md)　·　[香港及澳門用法](docs/zh-HK.md)　·　[English](docs/english.md)
 
 [先試交付前核對](try/work-check.md)　·　[下載純文字技能包](https://github.com/york0610/muse-work-skills/releases/latest/download/muse-skill-kit.zip)　·　[安裝與排錯](docs/guide.md)　·　[許願或回報](https://github.com/york0610/muse-work-skills/issues/new/choose)
 
+## v1.2｜排一趟旅行，聊久了也能接著改
+
+**[直接複製上工指令](QUICKSTART.md)**　已經跟 Muse 聊到一半？打開第二段「這串已經聊亂了」，讓它對照舊要求直接修稿。想開新聊天室就用第三段做交接卡。
+
+| 你現在卡在哪裡 | 試用技能 | 看這個細節 |
+| --- | --- | --- |
+| 從零開始排自由行 | [多日行程規劃](try/trip-planner.md) | 每晚住哪、行李在哪、隔天從哪出發，連費用和雨備一起排 |
+| 只想刪一站，其他別動 | [途中改行程](try/trip-replan.md) | 重新算受影響的路段，不把試算直接定案 |
+| 聊到後面，把已經講好的事忘了 | [長對話防漏](try/stay-on-track.md) | 找回有效限制，只改你指定的欄位，已刪項目不再出現 |
+| 想開新對話，又怕重講一遍 | [換聊天室接續](try/chat-handoff.md) | 把已定、未定、進度與下一步整理成能複製的交接卡 |
+
+要檢查單段交通能否趕上，用[行程時間軸](try/trip-timeline.md)。若是平常的喜好被一次例外蓋掉，用[舊偏好健檢](try/preference-check.md)。[看一趟旅程怎麼接力測試](docs/continuity.md)。
+
 ## 一起做百寶袋
 
-不會寫程式也可以加入。到[討論區](https://github.com/york0610/muse-work-skills/discussions)聊用法，或從[開放認領的新手任務](https://github.com/york0610/muse-work-skills/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22)挑一題，在下面留言就能參與。
+不會寫程式也可以加入。到[討論區](https://github.com/york0610/muse-work-skills/discussions)聊用法，或用[新手練習](docs/continuity.md)試試換聊天室，回報哪一條要求不見了。
 
 [提議新技能](https://github.com/york0610/muse-work-skills/issues/new?template=01-skill.yml)　·　[回報實測](https://github.com/york0610/muse-work-skills/issues/new?template=02-test.yml)　·　[補在地用語](https://github.com/york0610/muse-work-skills/issues/new?template=03-locale.yml)　·　[投稿指南](CONTRIBUTING.md)
-
-**這次新增**　[今天先回哪封](try/inbox-triage.md)、[哪一版才算數](try/version-check.md)、[交接文件試走](try/handoff-check.md)、[舊偏好健檢](try/preference-check.md)。每個都附一題測試和一題追問。
 
 ## 百寶袋怎麼用？
 
@@ -90,7 +101,7 @@
 | --- | --- |
 | [試用頁](try/) | 複製整段指令、跑兩道驗收題、選擇是否保存 |
 | [技能原始檔](skills/) | 查看各技能的 `SKILL.md` 規則與 `skill.yaml` 名稱和觸發說明 |
-| [情境題庫](tests/cases.yml) | 一次讀完 40 個例子和驗收重點 |
+| [情境題庫](tests/cases.yml) | 一次讀完 48 個例子和驗收重點 |
 | [安裝與排錯](docs/guide.md) | 學會判斷有沒有存好、為什麼排程沒跟著改、如何安全更新 |
 | [版本下載](https://github.com/york0610/muse-work-skills/releases) | 找只含技能、說明和授權的 ZIP，也可以保留舊版 |
 

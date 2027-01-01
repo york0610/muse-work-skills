@@ -5,14 +5,14 @@
 | 我想做的事 | 從哪裡開始 |
 | --- | --- |
 | 問怎麼用、分享自己的做法 | [進討論區](https://github.com/york0610/muse-work-skills/discussions) |
-| 花五分鐘幫忙試一題 | [挑一個開放中的任務](https://github.com/york0610/muse-work-skills/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22)，留言認領，回覆自己看到的結果 |
+| 花五分鐘幫忙試一題 | [做一次跨對話練習](docs/continuity.md)，或[查看可認領的任務](https://github.com/york0610/muse-work-skills/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22) |
 | 想要一個新技能或已有草稿 | [填技能提案](https://github.com/york0610/muse-work-skills/issues/new?template=01-skill.yml) |
 | 測出漏項或確認某種情境可用 | [填實測回報](https://github.com/york0610/muse-work-skills/issues/new?template=02-test.yml) |
 | 改善台灣、港澳或其他華語地區的說法 | [補在地用語](https://github.com/york0610/muse-work-skills/issues/new?template=03-locale.yml) |
 
 ## 第一個貢獻可以只是一則留言
 
-從[飲料改單實測](https://github.com/york0610/muse-work-skills/issues/1)、[港澳用語](https://github.com/york0610/muse-work-skills/issues/2)或[便當團購案例](https://github.com/york0610/muse-work-skills/issues/3)挑一題。先看現有回覆，若已有同一題，直接補充不同的條件即可。
+沒有開放中的任務時，可參考已結案的[飲料改單實測](https://github.com/york0610/muse-work-skills/issues/1)、[港澳用語](https://github.com/york0610/muse-work-skills/issues/2)或[便當團購案例](https://github.com/york0610/muse-work-skills/issues/3)。換一個條件測試，另填實測回報即可。
 
 **好例子**　「兩人跟單，其中一人後來改成少冰。助手把兩杯都改了。希望只改發話者那一杯。若他說兩杯都改，結果就應不同。」
 

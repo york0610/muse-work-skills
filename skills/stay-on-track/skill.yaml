@@ -1,0 +1,5 @@
+name: stay-on-track
+title: 長對話防漏
+description: 長對話反覆修改後漏條件、重問舊問題、把刪掉的項目加回來，或使用者說「你又忘了」「對一下進度」「之後照這版」時，重建目前版本並繼續工作。 Recover active requirements in a long conversation.
+category: Productivity
+include_in_prompt: true
